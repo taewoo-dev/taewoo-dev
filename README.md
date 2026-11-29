@@ -1,16 +1,14 @@
 # 김태우 · TaeWoo Kim
 
-AI가 작성한 코드도 팀의 설계 원칙을 지키는지 확인할 수 있게 만드는 Python 백엔드 개발자입니다.
-
-설계 원칙을 실행 가능한 검사로 옮기고, 모델과 개발 도구가 바뀌어도 계속 쓸 수 있는 검증 도구를 만드는 데 관심이 있습니다.
+Python으로 백엔드를 만듭니다. AI가 짠 코드를 리뷰할 때 자주 확인하는 규칙들을 Taut로 검사하고 있습니다.
 
 ## 대표 프로젝트
 
 ### [taut](https://github.com/taewoo-dev/taut) · Python 아키텍처 검사 CLI
 
-FastAPI 라우터가 서비스 레이어를 건너뛰어 저장소를 직접 호출하는 경우처럼, 프로젝트에서 정한 의존성 규칙을 어기는 코드를 찾습니다. 같은 규칙을 로컬과 CI에서 실행할 수 있습니다.
+FastAPI에서 JSON 응답 모델을 빠뜨리면 Taut가 알려줍니다. HTML 페이지에서는 같은 경고가 뜨지 않아야 해서, 두 경우를 나란히 테스트합니다.
 
-[재현 가능한 데모](https://github.com/taewoo-dev/taut#try-the-demo) · [PyPI](https://pypi.org/project/pytaut/) · [릴리스](https://github.com/taewoo-dev/taut/releases)
+[라우터 의존성 검사 데모](https://github.com/taewoo-dev/taut#try-the-demo) · [PyPI](https://pypi.org/project/pytaut/) · [릴리스](https://github.com/taewoo-dev/taut/releases)
 
 <details>
 <summary>터미널 데모 보기</summary>
