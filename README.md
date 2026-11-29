@@ -8,7 +8,7 @@ Python으로 백엔드를 만듭니다. AI가 짠 코드를 리뷰할 때 자주
 
 FastAPI에서 JSON 응답 모델을 빠뜨린 경우와 HTML 페이지를 `Response`로 반환한 경우를 나란히 테스트합니다. DB 세션을 열어 둔 채 외부 API를 호출하는 코드도 검사합니다.
 
-[응답 모델 예제](https://github.com/taewoo-dev/taut/tree/main/examples/response-model) · [DB 세션 예제](https://github.com/taewoo-dev/taut/blob/main/tests/fixtures/rules/runtime/transaction_violation.py) · [PyPI](https://pypi.org/project/pytaut/) · [릴리스](https://github.com/taewoo-dev/taut/releases)
+[응답 모델 예제](https://github.com/taewoo-dev/taut/tree/main/examples/response-model) · [DB 세션을 닫고 알림을 보내는 이유](https://github.com/taewoo-dev/taut/blob/main/docs/db-session-case.md) · [PyPI](https://pypi.org/project/pytaut/) · [릴리스](https://github.com/taewoo-dev/taut/releases)
 
 <details>
 <summary>터미널 데모 보기</summary>
