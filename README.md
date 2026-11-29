@@ -1,6 +1,8 @@
 # 김태우 · TaeWoo Kim
 
-Python 백엔드 개발자입니다. 코드에서 아키텍처 규칙을 검증하는 도구를 만들고, 실험으로 백엔드 성능을 비교합니다.
+AI가 작성한 코드도 팀의 설계 원칙을 지키는지 확인할 수 있게 만드는 Python 백엔드 개발자입니다.
+
+설계 원칙을 실행 가능한 검사로 옮기고, 모델과 개발 도구가 바뀌어도 계속 쓸 수 있는 검증 도구를 만드는 데 관심이 있습니다.
 
 ## 대표 프로젝트
 
@@ -19,7 +21,7 @@ FastAPI 라우터가 서비스 레이어를 건너뛰어 저장소를 직접 호
 
 ### [ORM-Performance-Test](https://github.com/taewoo-dev/ORM-Performance-Test) · FastAPI 부하 실험
 
-SQLAlchemy, Tortoise ORM, EdgeDB를 사용한 세 가지 FastAPI 구현에 Locust로 부하를 주고 응답 지연, 처리량, 오류율을 비교했습니다.
+SQLAlchemy, Tortoise ORM, EdgeDB를 사용한 FastAPI 구현에 같은 유형의 부하를 주고 응답 지연, 처리량, 오류율을 비교했습니다. 실험 조건과 결과를 공개해 비교의 근거를 확인할 수 있게 했습니다.
 
 [실험 결과](https://github.com/taewoo-dev/ORM-Performance-Test/blob/main/PERFORMANCE_RESULTS.md) · [실행 가이드](https://github.com/taewoo-dev/ORM-Performance-Test/blob/main/QUICK_START.md)
 
